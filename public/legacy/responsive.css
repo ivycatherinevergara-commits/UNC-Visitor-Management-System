@@ -1,0 +1,154 @@
+@media (max-width: 1150px) {
+  .stats-grid { grid-template-columns: repeat(3, 1fr); }
+  .hero-inner { gap: 30px; }
+  .seal-halo { width: 280px; height: 280px; }
+  .seal-halo img { width: 230px; height: 230px; }
+}
+@media (max-width: 900px) {
+  .app-shell { display: block; }
+  .sidebar { transform: translateX(-100%); transition: transform .2s ease; box-shadow: 18px 0 50px rgba(0,0,0,.18); }
+  body.nav-open .sidebar { transform: translateX(0); }
+  .nav-backdrop { position: fixed; inset: 0; z-index: 19; border: 0; background: rgba(20,18,19,.48); cursor: pointer; }
+  body.nav-open .nav-backdrop { display: block; }
+  .app-main { width: 100%; }
+  .menu-button { display: grid; }
+  .topbar { padding: 0 20px; }
+  .content { padding: 26px 20px 44px; }
+  .grid-main, .grid-2 { grid-template-columns: 1fr; }
+  .hero-inner { grid-template-columns: 1fr; text-align: center; padding-top: 58px; }
+  .hero-copy { margin-inline: auto; }
+  .hero-actions, .trust-row { justify-content: center; }
+  .hero-visual { min-height: 390px; }
+  .process-grid { grid-template-columns: repeat(2, 1fr); }
+  .role-gateway-main { padding-top: 48px; }
+  .security-quick-grid { grid-template-columns: 1fr; }
+  .security-review-grid { grid-template-columns: 1fr; }
+  .destination-quick-grid { grid-template-columns: 1fr; }
+  .admin-quick-grid { grid-template-columns: 1fr; }
+  .event-qr-layout { grid-template-columns: 1fr; }
+  .event-import-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card { padding: 18px; }
+  .toolbar > select,
+  .toolbar > input[type="date"] { flex: 1; max-width: none !important; min-width: 150px; }
+  .page-heading { align-items: flex-start; }
+  .page-heading > .btn { flex-shrink: 0; }
+  .pass { width: 100%; }
+}
+@media (max-width: 640px) {
+  .public-nav { padding: 0 18px; }
+  .public-nav .brand span, .public-nav-actions .btn-secondary { display: none; }
+  .hero-inner { padding-inline: 18px; }
+  .hero h1 { font-size: 39px; }
+  .hero-copy { font-size: 14px; }
+  .seal-halo { width: 230px; height: 230px; }
+  .seal-halo img { width: 190px; height: 190px; }
+  .floating-card { padding: 10px 12px; }
+  .process-section { padding: 65px 18px; }
+  .process-grid, .stats-grid, .form-grid, .role-grid, .visitor-type-grid { grid-template-columns: 1fr; }
+  .page-heading { align-items: flex-start; flex-direction: column; }
+  .content { padding-inline: 14px; }
+  .topbar { padding-inline: 14px; }
+  .user-chip > div:not(.avatar) { display: none; }
+  .pass-body { grid-template-columns: 1fr; }
+  .qr-box { margin: auto; }
+  .pass-footer, .form-actions { flex-direction: column-reverse; }
+  .pass-footer .btn, .form-actions .btn { width: 100%; }
+  .toolbar { align-items: stretch; }
+  .toolbar > *, .search-field { width: 100%; max-width: none !important; }
+  .scan-actions { display: grid; grid-template-columns: 1fr; }
+  .scan-actions .btn { width: 100%; }
+  .pass-qr-reader { min-height: 220px; }
+  .modal { padding: 20px 16px; }
+  .toast-region { left: 12px; right: 12px; top: 12px; }
+  .toast { width: 100%; }
+  .topbar { height: 64px; }
+  .detail-row { align-items: flex-start; }
+  .card-header { align-items: flex-start; }
+  .portal-role-grid { grid-template-columns: 1fr; }
+  .vehicle-choice-actions { grid-template-columns: 1fr; }
+  .registration-review-grid { grid-template-columns: 1fr; }
+  .review-summary-wide { grid-column: auto; }
+  .event-security-card { grid-template-columns: 52px minmax(0, 1fr); }
+  .event-security-actions { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+  .event-security-actions .btn { width: 100%; }
+  .event-security-date { width: 52px; height: 52px; }
+  .role-gateway-main { padding: 40px 18px 60px; }
+  .role-gateway-intro h1 { font-size: 38px; }
+}
+@media (max-width: 480px) {
+  .public-nav { height: 72px; padding-inline: 12px; gap: 8px; }
+  .public-nav .brand { gap: 8px; min-width: 0; }
+  .public-nav .brand img { width: 42px; height: 42px; flex: 0 0 42px; }
+  .public-nav .brand strong { font-size: 11px; }
+  .public-nav-actions .btn { width: 42px; padding: 0; font-size: 0; }
+  .public-nav-actions .btn svg { width: 18px; height: 18px; }
+  .hero-inner { padding-top: 46px; padding-bottom: 50px; }
+  .hero h1 { font-size: 34px; }
+  .hero-actions { display: grid; grid-template-columns: 1fr; }
+  .hero-actions .btn { width: 100%; }
+  .trust-row { display: grid; gap: 12px; justify-content: start; text-align: left; }
+  .hero-visual { min-height: 310px; }
+  .seal-halo { width: 205px; height: 205px; }
+  .seal-halo img { width: 170px; height: 170px; }
+  .seal-halo::before { inset: -18px; }
+  .seal-halo::after { inset: -36px; }
+  .floating-card { font-size: 10px; }
+  .floating-card.one { left: 0; bottom: 36px; }
+  .floating-card.two { right: 0; top: 32px; }
+  .section-heading h2 { font-size: 28px; }
+  .content { padding: 20px 12px 36px; }
+  .page-heading h1 { font-size: 23px; }
+  .card, .stat-card { border-radius: 11px; padding: 16px; }
+  .form-section { padding-bottom: 20px; margin-bottom: 20px; }
+  .form-actions { gap: 8px; }
+  .pass-header { padding: 18px; align-items: flex-start; }
+  .pass-header img { width: 46px; height: 46px; flex: 0 0 46px; }
+  .pass-body { padding: 20px 16px; gap: 20px; }
+  .pass-footer { padding: 14px 16px; }
+  .qr-box { width: 170px; height: 170px; }
+  .detail-row { display: grid; gap: 4px; }
+  .detail-row strong { text-align: left; }
+  .record-status-strip { grid-template-columns: repeat(2, 1fr); }
+  .record-status-strip > div:nth-child(2) { border-right: 0; }
+  .record-status-strip > div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .admin-activity-card .activity-list { grid-template-columns: 1fr; }
+  .user-chip { gap: 6px; }
+  .topbar-right { gap: 7px; }
+  .topbar small { font-size: 9px; }
+  .activity-item { grid-template-columns: 32px minmax(0, 1fr); }
+  .activity-item time { grid-column: 2; }
+  .role-gateway-intro h1 { font-size: 32px; }
+  .portal-role-card { min-height: 136px; padding: 18px; grid-template-columns: 42px minmax(0,1fr) 18px; gap: 12px; }
+  .portal-role-icon { width: 42px; height: 42px; }
+  .portal-role-card strong { font-size: 14px; }
+  .login-main { padding: 30px 12px 44px; }
+  .login-card { padding: 24px 18px; }
+  .login-card h1 { font-size: 24px; }
+  .security-flow { overflow-x: auto; justify-content: flex-start; padding: 4px 2px 8px; }
+  .security-flow li { min-width: 86px; }
+  .review-details { grid-template-columns: 1fr; }
+  .review-identity { grid-template-columns: auto 1fr; }
+  .review-identity > .badge { grid-column: 2; justify-self: start; }
+  .flow-actions, .decision-actions { display: grid; grid-template-columns: 1fr; }
+  .flow-actions .btn, .decision-actions .btn { width: 100%; }
+  .decision-actions .btn-secondary { order: 3; }
+  .vehicle-plate strong { font-size: 24px; }
+}
+@media (max-width: 360px) {
+  .public-nav .brand strong { max-width: 138px; }
+  .hero h1 { font-size: 30px; }
+  .content { padding-inline: 10px; }
+  .card { padding: 14px; }
+  .stat-value { font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

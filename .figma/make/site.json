@@ -1,0 +1,10 @@
+{
+  "description": "Helps users continue and manage their projects by organizing work and making it easier to pick up where they left off.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
